@@ -4,15 +4,15 @@ Analysis code accompanying the manuscript:
 
 > **[Manuscript title to be inserted upon acceptance]**
 > Chenyang Wang et al.
-> *Cancer Research*, 2026 (under review; manuscript ID: CAN-26-2795)
+
 
 ---
 
 ## Overview
 
-This repository contains all custom code used to generate the analyses and figures in the manuscript. The work characterizes IL-27¨Cdriven fragile Treg programs in the human ovarian-cancer microenvironment using a combination of bulk transcriptomics, CUT&Tag-seq, single-cell RNA-seq, high-dimensional flow cytometry, and spatial transcriptomics.
+This repository contains all custom code used to generate the analyses and figures in the manuscript. The work characterizes IL-27¨Cdriven fragile Treg programs in the human ovarian-cancer microenvironment using a combination of bulk transcriptomics, single-cell RNA-seq, high-dimensional flow cytometry, and spatial transcriptomics.
 
-A detailed step-by-step laboratory protocol for the CUT&Tag-seq workflow is deposited separately on **protocols.io** (DOI: [10.17504/protocols.io.j4pscqvnf](https://dx.doi.org/10.17504/protocols.io.j4pscqvnf)).
+
 
 ---
 
